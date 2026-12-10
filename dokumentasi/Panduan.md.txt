@@ -1,0 +1,76 @@
+# Panduan Kolaborasi Tim
+
+Panduan ini menjelaskan cara anggota kelompok bekerja di repository ini menggunakan Git dan GitHub.
+
+## 1. Persiapan
+
+1. Pastikan Git terpasang: `git --version`
+2. Atur identitas Git (cukup sekali):
+   ```
+   git config --global user.name "Nama Mahasiswa"
+   git config --global user.email "email-github@example.com"
+   ```
+3. Pastikan sudah diundang sebagai collaborator dan menerima undangannya.
+
+## 2. Mengambil Repository
+
+```
+git clone https://github.com/USERNAME/proyek-ptik-kelompok-01.git
+cd proyek-ptik-kelompok-01
+```
+
+## 3. Bekerja di Branch Sendiri
+
+1. Buat branch sesuai tugas, misalnya:
+   ```
+   git switch -c fitur-dokumentasi
+   ```
+2. Periksa branch aktif dengan `git branch` (tanda `*`).
+3. Jangan mengerjakan tugas langsung di branch `main`.
+
+## 4. Menyimpan dan Mengirim Perubahan
+
+```
+git status
+git add .
+git commit -m "Pesan singkat tentang perubahan"
+git push -u origin nama-branch
+```
+
+Gunakan pesan commit yang jelas, misalnya "Menambahkan dokumentasi fitur".
+
+## 5. Membuat Pull Request
+
+1. Buka repository di GitHub, klik **Compare & pull request**.
+2. Atur base ke `main` dan compare ke branch sendiri.
+3. Isi judul dan deskripsi perubahan, lalu klik **Create pull request**.
+4. Anggota lain memeriksa tab **Files changed** dan memberi komentar atau persetujuan.
+5. Team Leader menggabungkan dengan **Merge pull request**, lalu **Confirm merge**.
+
+## 6. Memperbarui Repository Lokal
+
+Setelah perubahan digabung ke `main`:
+
+```
+git switch main
+git pull origin main
+git log --oneline --graph --all
+```
+
+## 7. Jika Terjadi Merge Conflict
+
+1. Buka file yang konflik.
+2. Cari penanda `<<<<<<<`, `=======`, `>>>>>>>`.
+3. Pilih atau gabungkan isi yang disepakati, lalu hapus semua penanda.
+4. Simpan, lalu jalankan:
+   ```
+   git add nama-file
+   git commit -m "Menyelesaikan merge conflict"
+   ```
+
+## 8. Aturan Tim
+
+- Setiap anggota memakai akun GitHub sendiri.
+- Setiap anggota wajib punya branch sendiri dan minimal satu commit.
+- Semua perubahan masuk ke `main` melalui Pull Request, bukan edit langsung.
+- Jangan membagikan password atau token GitHub kepada siapa pun.
