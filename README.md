@@ -8,7 +8,7 @@ Praktikum Git Branching dan Kolaborasi Tim
 
 
 
-\## Deskripsi Proyek
+\## Aplikasi Inventaris Sederhana
 
 Repository ini merupakan proyek kolaborasi tim untuk mata kuliah Praktikum Teknologi Informasi dan Komputer (PTIK). Proyek ini dibuat untuk mempraktikkan alur kerja pengembangan perangkat lunak secara tim menggunakan Git dan GitHub, mulai dari pembuatan branch terpisah, pengelolaan file dokumentasi, hingga penggabungan kode (merge/pull request).
 
