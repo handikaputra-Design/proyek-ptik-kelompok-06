@@ -1,0 +1,16 @@
+# Dokumentasi Fitur
+
+Proyek: Praktikum Git Branching  dan Kolaborasi Tim
+
+## Daftar Fitur
+
+**Pembagian branch per anggota**
+   Setiap anggota bekerja di branch masing-masing agar pekerjaan tidak saling menimpa.
+
+2. **Pull Request dan review**
+   Perubahan ditinjau anggota lain lewat Pull Request sebelum digabung ke main.
+
+3. **Riwayat perubahan (commit history)**
+   Semua perubahan tercatat di Git sehingga mudah dilacak siapa mengubah apa.
+
+
